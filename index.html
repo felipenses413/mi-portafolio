@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Samuel | Portafolio de Desarrollador</title>
+    <meta name="description" content="Portafolio de Samuel, desarrollador web especialidado en Bash, Python y diseño fronted moderno con HTML, CSS Y JAVASCRIPT">
+    <meta name="author" content="Samuel">
+    <meta name="keyword" content="Desarrollador web, Bash, Python, Frontend, Portafolio, Programador">
+    <meta property="og:title" content="Samuel - Desarrollador web">
+    <meta property="og:description" content="Mira mis últimos proyectos y habilidades en desarrollo web y scripting.">
+    <meta property="og:image" content="url-foto-perfil-jpg">
+    <meta property="og:type" content="website">
+    <link rel="stylesheet" href="styles.css">
+    </head>
+<body>
+    <header>
+        <h1> Samuel - Desarrollador web </h1>
+        <button id="dark-mode-toggle">&#9728;</button>
+        <button id="menu-toggle" aria-expanded="false" aria-controls="main-nav">
+            &#9776;
+        </button>
+        <nav id="main-nav">
+            <ul>
+                <li><a href="#Inicio">Inicio</a></li>
+                <li><a href="#Proyectos">Proyectos</a></li>
+                <li><a href="#habilidades">Habilidades</a></li>
+                <li><a href="Contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+<script src="script.js"></script>
+    <main>
+
+        <section id="inicio">
+            <h2> Hola, Soy Samuel.</h2>
+            <p>Apasionado por Bash, Python, y construyendo sitios modernos con HTML, CSS Y JAVASCRIPT.</p>
+            <img src="tu_foto.jpg" alt="Mi foto de perfil" width="300">
+        </section>
+
+        <section id="proyectos">
+            <h2>Mis Proyectos</h2>
+            <div class="proyecto-card">
+                <h3>Administrador de logs(Bash)</h3>
+                <p>Script avanzado en Bash para monitoreo y mantenimiento de archivos de registro del servidor. </p>
+                <a href="#" class="btn-proyecto"> Ver Código (GitHub)</a>
+            </div>
+        </section>
+
+        <section id="habilidades">
+            <h2>Habilidades Técnicas</h2>
+            <ul>
+                <li>HTML5 y CSS3</li>
+                <li>Bash Scripting</li>
+                <li>JAVASCRIPT</li>
+                <li>Linux / Terminal</li>
+            </ul>
+        </section>
+
+        <section id="contacto">
+            <h2>Contáctame</h2>
+            <form action="#" method="POST">
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre" required>
+ 
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="mensaje">Mensaje:</label>
+                <textarea id="mensaje" name="mensaje" rows="4"></textarea>
+
+                <button type="submit"> Enviar Mensaje</button>
+            </form>  
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Samuel. Construido con HTML, CSS y JavaScript.</p>
+    </footer>
+</body>
